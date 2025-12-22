@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ahmed</h1>
+<h1 align="center">Hi 👋, I'm Ahmed Al-Rashedi</h1>
 <h3 align="center">IT Specialist and Flutter Developer</h3>
 
 - 📫 How to reach me **ahmedalrashedi333@gmail.com@gmail.com**
