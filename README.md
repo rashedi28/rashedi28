@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ahmed Al-Rashedi</h1>
 <h3 align="center">IT Specialist and Flutter Developer</h3>
 
-- 📫 How to reach me **ahmedalrashedi333@gmail.com@gmail.com**
+- 📫 How to reach me **ahmedalrashedi333@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -10,8 +10,6 @@
 <a href="https://stackoverflow.com/users/rashedi28" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="rashedi28" height="30" width="40" /></a>
 <a href="https://fb.com/rashedi28" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="rashedi28" height="30" width="40" /></a>
 <a href="https://instagram.com/rashedi28" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rashedi28" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/rashedi28" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="rashedi28" height="30" width="40" /></a>
-<a href="https://discord.gg/rashedi28" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="rashedi28" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
